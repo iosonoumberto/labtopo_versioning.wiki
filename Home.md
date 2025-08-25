@@ -17,7 +17,7 @@ A second script aims at loading a given existing branch into our network so to b
 
 Wiki contents:
 
-* [[Pre-requisites]]
+* [[Prerequisites]]
 * [[Github login]]
 * [[Settings file]]
 * [[Script usage]]
